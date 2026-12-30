@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CXRF Lab 3D — interactive experiments in geometry, light and motion.">
+<meta name="theme-color" content="#0a0a0a">
+<title>CXRF Lab 3D — Geometry / Light / Motion</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">CXRF<span>.</span><small> / LAB</small></a><nav aria-label="Navigation"><a href="index.html" data-es="← Inicio">← Home</a><button id="language" type="button" aria-label="Cambiar idioma">ES</button></nav></header>
+<main>
+<section class="intro">
+<div><p class="mono kicker"><i></i> <span data-es="EXPERIMENTOS / 01–03">EXPERIMENTS / 01–03</span></p><h1>Lab<span> 3D.</span></h1><p data-es="Geometría. Luz. Movimiento. Un espacio interactivo para explorar lo que el código puede crear.">Geometry. Light. Motion. An interactive space to explore what code can create.</p></div>
+<aside><span class="mono">CXRF / R&amp;D</span><strong data-es="LABORATORIO DIGITAL">DIGITAL LABORATORY</strong><span class="mono" data-es="3 ESCENAS · 100% LOCAL">3 SCENES · 100% LOCAL</span></aside>
+</section>
+<section class="console" aria-label="3D laboratory">
+<div class="viewport">
+<div class="stage">
+<div class="fallback" aria-hidden="true"><div class="object"><div></div><div></div><div></div></div></div>
+<canvas id="scene" tabindex="0" aria-label="Interactive 3D viewport"></canvas>
+<div class="reticle" aria-hidden="true"></div><div class="stage-top mono"><span><i></i> <span id="engine">CSS / STATIC</span></span><span id="scene-code">01 / 03</span></div>
+<div class="stage-bottom mono"><span id="view-info">AZ 20° · EL 15° · 100%</span><span data-es="PERSPECTIVA / 3D">PERSPECTIVE / 3D</span></div>
+</div>
+<div class="tools" aria-label="Viewport controls">
+<div class="control-group"><button type="button" data-orbit="left" aria-label="Orbit left">←</button><button type="button" data-orbit="right" aria-label="Orbit right">→</button><button type="button" data-orbit="up" aria-label="Orbit up">↑</button><button type="button" data-orbit="down" aria-label="Orbit down">↓</button></div>
+<div class="control-group"><button type="button" id="out" aria-label="Zoom out">−</button><button type="button" id="in" aria-label="Zoom in">＋</button><button type="button" id="reset" data-es="Restaurar">Reset</button></div>
+<div class="control-group"><button type="button" id="wire" aria-pressed="false" data-es="Malla">Wireframe</button><button type="button" id="spin" aria-pressed="false" data-es="Girar">Rotate</button></div>
+</div>
+<p class="instructions" data-es="Arrastra o usa las flechas para orbitar. Rueda / pellizca para acercar. +/− y R en el visor.">Drag or use arrows to orbit. Wheel / pinch to zoom. +/− and R in the viewport.</p>
+<p class="fallback-note" id="fallback-note" role="status" hidden data-es="WebGL no está disponible. Se muestra una vista estática de cada experimento.">WebGL is unavailable. A static view of each experiment is shown.</p>
+<noscript><p class="fallback-note">Enable JavaScript for the interactive 3D lab. / Activa JavaScript para el laboratorio 3D interactivo.</p></noscript>
+</div>
+<div class="panel">
+<p class="mono panel-label" data-es="SELECCIONAR ESCENA">SELECT SCENE</p>
+<div class="scene-list" aria-label="Scenes">
+<button class="scene-btn" type="button" aria-pressed="true" data-scene="0"><span class="number">01</span><span><b>CORE</b><small data-es="Forma / estructura">Form / structure</small></span><span aria-hidden="true">◇</span></button>
+<button class="scene-btn" type="button" aria-pressed="false" data-scene="1"><span class="number">02</span><span><b>FLUX</b><small data-es="Curva / continuidad">Curve / continuity</small></span><span aria-hidden="true">∞</span></button>
+<button class="scene-btn" type="button" aria-pressed="false" data-scene="2"><span class="number">03</span><span><b>TERRAIN</b><small data-es="Campo / relieve">Field / relief</small></span><span aria-hidden="true">▦</span></button>
+</div>
+<div class="detail" aria-live="polite"><p class="mono" id="detail-code">SCENE 01 / CORE</p><h2 id="scene-title">Core</h2><p id="scene-description">A faceted crystal suspended within three orbital rings. A study in light and structure.</p><div class="metrics"><div><span data-es="TIPO DE MALLA">MESH TYPE</span><strong id="mesh">Crystal</strong></div><div><span data-es="TRIÁNGULOS">TRIANGLES</span><strong id="triangles">—</strong></div></div></div>
+</div>
+</section>
+<section class="notes"><div><p class="mono" data-es="SOBRE EL LABORATORIO">ABOUT THE LAB</p><h2 data-es="Diseño a través del código.">Design through code.</h2></div><p data-es="Tres estudios originales generados por código, renderizados en tu navegador. Sin datos personales, cuentas ni descargas. Un experimento creativo independiente.">Three original procedural studies, rendered in your browser. No personal data, accounts or downloads. An independent creative experiment.</p></section>
+</main>
+<footer><span>© 2026 CXRF / LAB 3D</span><a href="index.html" data-es="Volver a CXRF ↗">Back to CXRF ↗</a></footer>
+</body></html>
